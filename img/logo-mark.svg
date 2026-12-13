@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="ΚΑΜ">
+    <rect x="10" y="18" width="60" height="14" rx="2" fill="hsl(276 48% 35%)" opacity=".28"/>
+    <rect x="10" y="33" width="60" height="14" rx="2" fill="hsl(276 48% 35%)" opacity=".5"/>
+    <rect x="10" y="48" width="60" height="14" rx="2" fill="hsl(276 48% 35%)" opacity=".85"/>
+    <text x="40" y="46" text-anchor="middle" font-family=""Newsreader", serif" font-size="22" fill="hsl(177.66666666666663 24% 11%)" letter-spacing="2">ΚΑΜ</text></svg>
