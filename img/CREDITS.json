@@ -1,0 +1,114 @@
+[
+ {
+  "slot": "hero-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-YzBSMukvJVY.jpg",
+  "credit": "Photo by Centre for Ageing Better on Unsplash",
+  "alt": "a woman pushing a shopping cart down a hallway"
+ },
+ {
+  "slot": "people-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-CCDMI3dfnIo.jpg",
+  "credit": "Photo by Fotos on Unsplash",
+  "alt": "a doctor with her hand up"
+ },
+ {
+  "slot": "people-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-FVh_yqLR9eA.jpg",
+  "credit": "Photo by Humberto Chávez on Unsplash",
+  "alt": "woman standing under tree"
+ },
+ {
+  "slot": "svc-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-DK--4VWK1tw.jpg",
+  "credit": "Photo by National Cancer Institute on Unsplash",
+  "alt": "A doctor in a white coat talking to a patient in a hospital bed"
+ },
+ {
+  "slot": "hero-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-_oUD74f-Lhk.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor examines boy's chest with stethoscope while mother watches"
+ },
+ {
+  "slot": "hero-3",
+  "source": "pool",
+  "rel": "health/health-p12.jpg",
+  "credit": "Unsplash pool",
+  "alt": "κλινική συνάντηση"
+ },
+ {
+  "slot": "bio",
+  "source": "pool",
+  "rel": "health/health-p13.jpg",
+  "credit": "Unsplash pool",
+  "alt": "κλινική συνάντηση"
+ },
+ {
+  "slot": "svc-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-C5zb9PE9Ccc.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor consults with grandfather and grandson in office"
+ },
+ {
+  "slot": "svc-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-BsboLMESZg8.jpg",
+  "credit": "Photo by Ninthgrid on Unsplash",
+  "alt": "Two men sitting at a desk talking to each other"
+ },
+ {
+  "slot": "people-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-J_993suZjc0.jpg",
+  "credit": "Photo by National Cancer Institute on Unsplash",
+  "alt": "man in white button up shirt holding white tablet computer"
+ },
+ {
+  "slot": "gallery-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-nUQIh8RH2XQ.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor consults with a distressed male patient in office"
+ },
+ {
+  "slot": "gallery-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-Ey-IxmbZ5TQ.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor consulting with an elderly patient in an office"
+ },
+ {
+  "slot": "gallery-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-BSozBCQn6oY.jpg",
+  "credit": "Photo by CDC on Unsplash",
+  "alt": "woman inject boy on arm"
+ },
+ {
+  "slot": "detail-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-JJEOuvnY1Tw.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor wearing a stethoscope sits at a desk"
+ },
+ {
+  "slot": "detail-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-yxZMYCXHhio.jpg",
+  "credit": "Photo by Eben Kassaye on Unsplash",
+  "alt": "a woman standing in front of a row of benches"
+ },
+ {
+  "slot": "contact",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-NDOYHZ_98Rw.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor checks patient's blood pressure with stethoscope"
+ }
+]
